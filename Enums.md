@@ -1,0 +1,1 @@
+This is a list of enum types used in various Models in the backend.
