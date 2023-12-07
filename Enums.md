@@ -7,3 +7,10 @@ Describes the status of a Ticket. Possible values:
 - `failed_by_admin`
 
 ...etc [MORE TO COME]
+
+# PaymentStatus
+Describes the status of a Payment. Possible values:
+- `paid` - This payment has successfully been paid and completed.
+- `failed_by_`
+
+...etc [MORE TO COME]
