@@ -1,4 +1,4 @@
 Welcome to the BitTan wiki! Head to [[Quick Start]] to get started with development.
 
 # About: Backend
-The backend is written in Django 5.0 with a Postgres database.
+The backend is written in Django 5.0 with a PostgreSQL database.
