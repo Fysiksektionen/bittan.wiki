@@ -1,5 +1,5 @@
 # Backend
-To start the backend locally, you must have [Docker](https://www.docker.com/get-started/) installed. Run the following command in `/backend/`: `docker-compose up --build --detach`
+To start the backend locally, you must have [Docker](https://www.docker.com/get-started/) installed. Run the following command in `/backend/`: `docker-compose up --build --detach`.
 
 To fill the database with mock data, first access a terminal in the server container, for example by running `docker exec -it bittan_server bash`. In there, run `./create_mockdata.sh` followed by `1`.
 
