@@ -13,7 +13,7 @@ Describes one potential ticket, or an attempt at creating a ticket. Fields:
 Describes one potential payment, or an attempt at creating a payment. Fields:
 - `time_created`
 - `swish_id`
-- `tickets`
+- ~~tickets~~
 - `status`
 - `telephone_number`
 - `email`
