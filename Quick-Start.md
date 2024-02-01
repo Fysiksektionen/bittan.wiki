@@ -7,4 +7,4 @@ To fill the database with mock data, first access a terminal in the server conta
 At this point, you should be able to open your favorite browser and go to `localhost:8000/admin` and login to the admin page with username "admin" and password "admin"!
 
 ## Testing
-Run `python3 manage.py test` in the server container (see [Local Startup](local-startup)) to run all backend tests.
+Run `python3 manage.py test` in the server container (see [Local Startup](#local-startup)) to run all backend tests.
