@@ -1,10 +1,25 @@
 # Backend
 ## Local Startup
-To start the backend locally, you must have [Docker](https://www.docker.com/get-started/) installed. Run the following command in `/backend/`: `docker compose up --build --detach`.
+To start the backend locally, you must have [Docker](https://www.docker.com/get-started/) installed. Run the following command in `/backend/`:
+```
+docker compose up --build
+```
 
-To fill the database with mock data, first access a terminal in the server container, for example by running `docker exec -it bittan_server bash`. In there, run `./create_mockdata.sh` followed by `1`. NOTE: Depending on Git config, Windows users may need to change CRLF to LF in the files `create_mockdata.sh` and `scripts/create_mockdata.py`.
+You can access a terminal in the server container, for example by running:
+```
+docker exec -it bittan_server bash
+```
+In this terminal, you can fill the database with mock data by running:
+```
+./create_mockdata.sh
+```
+followed by `1`. NOTE: Depending on Git config, Windows users may need to change CRLF to LF in the files `create_mockdata.sh` and `scripts/create_mockdata.py`.
 
 At this point, you should be able to open your favorite browser and go to `localhost:8000/admin` and login to the admin page with username "admin" and password "admin"!
 
 ## Testing
-Run `python3 manage.py test` in a server container terminal (see [Local Startup](#local-startup) for how to access one) to run all backend tests.
+Run
+```
+python3 manage.py test
+```
+in a server container terminal (see [Local Startup](#local-startup) for how to access one) to run all backend tests.
