@@ -38,8 +38,14 @@ $ pip install -r requirements.txt
 
 
 ## Testing
-Run
+To run all tests, run:
 ```
 python3 manage.py test
 ```
-in a server container terminal (see [Local Startup](#local-startup) for how to access one) to run all backend tests.
+in a server container terminal (see [Local Startup](#local-startup) for how to access one).
+
+To run tests in a specific module, for example the `mail` module, run:
+```
+python3 manage.py test bittan.tests.mail
+```
+Of course, `mail` may be replaced with any module found in `/bittan/tests/`.
