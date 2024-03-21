@@ -14,7 +14,6 @@ Describes one potential payment, or an attempt at creating a payment. Fields:
 - `swish_id`
 - `status`
 - `email`
-- `total_price`
 - `sent_email`
 - `payment_started`
 
