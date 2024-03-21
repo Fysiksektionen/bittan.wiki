@@ -11,14 +11,14 @@ Describes one potential ticket, or an attempt at creating a ticket. Fields:
 
 # Payment
 Describes one potential payment, or an attempt at creating a payment. Fields:
-- `time_created`
+- `expires_at`
 - `swish_id`
 - ~~tickets~~
 - `status`
-- `telephone_number`
 - `email`
 - `total_price`
 - `sent_email`
+- `payment_started`
 
 # ChapterEvent
 Describes one event at Fysiksektionen (such as one day of Fysikalen) where tickets can be bought. Fields:
