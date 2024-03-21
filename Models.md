@@ -3,10 +3,9 @@ This is a list of all models used in the Django database, along with their field
 # Ticket
 Describes one potential ticket, or an attempt at creating a ticket. Fields:
 - `id`
-- `external_id`
+- `external_id`: Six letters (unique) used to identify this ticket in external settings, ie. what is shown to the customer
 - `time_created`
 - `payment`
-- `status`
 - `ticket_type`
 
 # Payment
