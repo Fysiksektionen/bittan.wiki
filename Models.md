@@ -24,10 +24,10 @@ Describes one event at Fysiksektionen (such as one day of Fysikalen) where ticke
 - `max_tickets`
 - `sales_stop_at`
 - `ticket_types`
+- `reservation_duration`
 
 # TicketType
 Describes one type of ticket (such as Student Discount Tickets or Full Price Tickets). Fields:
 - `price`
 - `title`
 - `description`
-- `reservation_duration`
