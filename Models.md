@@ -15,7 +15,7 @@ Describes one potential payment, or an attempt at creating a payment. Fields:
 - `status`
 - `email`
 - `sent_email`
-- `payment_started`
+- `payment_started`: Whether a real (Swish) payment may have been started; if so, this Payment should not be cleaned.
 
 # ChapterEvent
 Describes one event at Fysiksektionen (such as one day of Fysikalen) where tickets can be bought. Fields:
