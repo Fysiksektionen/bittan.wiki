@@ -1,5 +1,4 @@
-# Backend
-## Local Startup
+# Local Startup
 To start the backend locally, you must have [Docker](https://www.docker.com/get-started/) installed. Run the following command in `/backend/`:
 ```
 docker compose up --build
@@ -37,7 +36,7 @@ $ pip install -r requirements.txt
 ```
 
 
-## Testing
+# Testing
 To run all tests, run:
 ```
 python3 manage.py test
