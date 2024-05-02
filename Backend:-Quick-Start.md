@@ -1,4 +1,3 @@
-# Local Startup
 To start the backend locally, you must have [Docker](https://www.docker.com/get-started/) installed. Run the following command in `/backend/`:
 ```
 docker compose up --build
