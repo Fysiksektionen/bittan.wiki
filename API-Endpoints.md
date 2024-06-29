@@ -23,7 +23,28 @@ If successfull a session cookie will be returned.
 
 |Response code||
 |---------:|:---------------|
-|||
-|||
-|||
-|||
+|201 CREATED|Reservation of tickets are successfull. Recieves a session cookie that is used to access the tickets. |
+|403 FORBIDDEN|Returned if the request tried to perform forbidden operations. Such as requesting to many or a negative amount of tickets.|
+|500 INTERNAL SERVER ERROR|Returned when there is an unknown error with the server. |
+
+## Example request
+
+```bash
+curl --cookie-jar cookies.utf8 -v POST <Your URL>/reserve-ticket/ \
+        --header "Content-Type:application/json" \
+        --data '{
+                "chapter_event": "<Event_Id>",
+                "tickets":
+                [
+                        {
+                                "ticket_type": "<Ticket Type1>",
+                                "count": <Count1>
+                        },
+                        {
+                                "ticket_type": "<Ticket Type2>"
+                                "count": <Count2>
+                        }
+                ]
+        }'
+```
+Reserves tickets to the event with event_id. Reserves Count1 of Type1 tickets and Count2 of Type2 tickets. 
