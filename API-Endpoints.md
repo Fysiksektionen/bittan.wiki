@@ -17,18 +17,19 @@ The parameters and data of this endpoint are subjects to change since the API is
         How many of the ticket type to reserve. Minimum value is $1$. 
 
 ## Response
-If successfull a session cookie will be returned. 
+If successful a session cookie will be returned. 
 
 ## Response codes 
 
 |Response code||
 |---------:|:---------------|
-|201 CREATED|Reservation of tickets are successfull. Recieves a session cookie that is used to access the tickets. |
+|201 CREATED|Reservation of tickets are successful. Receives a session cookie that is used to access the tickets. |
 |403 FORBIDDEN|Returned if the request tried to perform forbidden operations. Such as requesting to many or a negative amount of tickets.|
 |500 INTERNAL SERVER ERROR|Returned when there is an unknown error with the server. |
 
 ## Example request
 
+Request using curl. The cookie.utf8 file is the same file that the request in reserve ticket created. 
 ```bash
 curl --cookie-jar cookies.utf8 -v POST <Your URL>/reserve-ticket/ \
         --header "Content-Type:application/json" \
@@ -47,4 +48,71 @@ curl --cookie-jar cookies.utf8 -v POST <Your URL>/reserve-ticket/ \
                 ]
         }'
 ```
-Reserves tickets to the event with event_id. Reserves Count1 of Type1 tickets and Count2 of Type2 tickets. 
+Response
+```bash
+< HTTP/1.1 201 Created
+< Date: Sat, 29 Jun 2024 08:19:21 GMT
+< Server: WSGIServer/0.2 CPython/3.12.3
+< Vary: Accept, Cookie
+< Allow: POST, OPTIONS
+< X-Frame-Options: DENY
+< Content-Length: 0
+< X-Content-Type-Options: nosniff
+< Referrer-Policy: same-origin
+< Cross-Origin-Opener-Policy: same-origin
+* Added cookie sessionid="eyJyZXNlcnZlZF9wYXltZW50IjoxMn0:1sNTIn:oqSXzVkzxHF4VCBvXiN8qkEispZdb11Y76Xcmo7ckAo" for domain localhost, path /, expire 1720858761
+< Set-Cookie:  sessionid=eyJyZXNlcnZlZF9wYXltZW50IjoxMn0:1sNTIn:oqSXzVkzxHF4VCBvXiN8qkEispZdb11Y76Xcmo7ckAo; expires=Sat, 13 Jul 2024 08:19:21 GMT; HttpOnly; Max-Age=1209600; Path=/; SameSite=Lax
+```
+Reserves tickets to the event with event_id. Reserves Count1 of Type1 tickets and Count2 of Type2 tickets. Saves the response cookie in the file cookies.utf8.
+
+
+
+# Start payment
+Currently only available in ticket-reservation branch. 
+`POST /start-payment/`
+Starts the swish payment process. 
+
+## Request body
+The parameters and data of this endpoint are subjects to change since the API is still in development. 
+
+* `email_address` `string` *Required*</span> <br>
+    The email address of the customer where the tickets are going to be sent.  
+
+## Response
+If successful a swish token is sent. This token is used to interact with the users swish app. 
+
+## Response codes 
+
+|Response code||
+|---------:|:---------------|
+|200 OK|Starting the payment is successful. Receives a Swish token. |
+|403 FORBIDDEN|Returned if the user session is expired. |
+|500 INTERNAL SERVER ERROR|Returned when there is an unknown error with the server. |
+
+## Example request
+Request using curl. 
+```bash
+curl -v --cookie cookies.utf8 <Your URL>/start-payment/ \
+        --header "Content-Type:application/json" \
+        --data '{
+                "email_address": "<EMAIL>"
+        }'
+```
+Response
+```bash
+< HTTP/1.1 200 OK
+< Date: Sat, 29 Jun 2024 08:20:29 GMT
+< Server: WSGIServer/0.2 CPython/3.12.3
+< Content-Type: application/json
+< Vary: Accept, Cookie
+< Allow: POST, OPTIONS
+< X-Frame-Options: DENY
+< Content-Length: 34
+< X-Content-Type-Options: nosniff
+< Referrer-Policy: same-origin
+< Cross-Origin-Opener-Policy: same-origin
+<
+* Connection #0 to host localhost left intact
+"e2ce062d69294373838e65f6e5d24b1c"
+```
+Starts a swish payment and returns the Swish token. 
