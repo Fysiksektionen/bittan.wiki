@@ -3,7 +3,7 @@ Currently only available in ticket-reservation branch.
 `POST /reserve-ticket/`
 Reserves ticket for later payment. 
 
-## Request body
+### Request body
 The parameters and data of this endpoint are subjects to change since the API is still in development. 
 
 * `chapter_event` `string` *Required*</span> <br>
@@ -16,10 +16,10 @@ The parameters and data of this endpoint are subjects to change since the API is
     * `count` `int` *Required* <br>
         How many of the ticket type to reserve. Minimum value is $1$. 
 
-## Response
+### Response
 If successful a session cookie will be returned. 
 
-## Response codes 
+### Response codes 
 
 |Response code||
 |---------:|:---------------|
@@ -27,7 +27,7 @@ If successful a session cookie will be returned.
 |403 FORBIDDEN|Returned if the request tried to perform forbidden operations. Such as requesting to many or a negative amount of tickets.|
 |500 INTERNAL SERVER ERROR|Returned when there is an unknown error with the server. |
 
-## Example request
+### Example request
 
 Request using curl. The cookie.utf8 file is the same file that the request in reserve ticket created. 
 ```bash
@@ -72,16 +72,16 @@ Currently only available in ticket-reservation branch.
 `POST /start-payment/`
 Starts the swish payment process. 
 
-## Request body
+### Request body
 The parameters and data of this endpoint are subjects to change since the API is still in development. 
 
 * `email_address` `string` *Required*</span> <br>
     The email address of the customer where the tickets are going to be sent.  
 
-## Response
+### Response
 If successful a swish token is sent. This token is used to interact with the users swish app. 
 
-## Response codes 
+### Response codes 
 
 |Response code||
 |---------:|:---------------|
@@ -89,7 +89,7 @@ If successful a swish token is sent. This token is used to interact with the use
 |403 FORBIDDEN|Returned if the user session is expired. |
 |500 INTERNAL SERVER ERROR|Returned when there is an unknown error with the server. |
 
-## Example request
+### Example request
 Request using curl. 
 ```bash
 curl -v --cookie cookies.utf8 <Your URL>/start-payment/ \
