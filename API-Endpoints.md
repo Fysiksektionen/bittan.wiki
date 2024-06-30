@@ -73,6 +73,7 @@ Reserves tickets to the event with event_id. Reserves Count1 of Type1 tickets an
 Currently only available in ticket-reservation branch. 
 
 `POST /start-payment/`
+
 Starts the swish payment process. 
 
 
