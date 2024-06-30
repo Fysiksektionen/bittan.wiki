@@ -1,6 +1,8 @@
 # Reserve ticket
 Currently only available in ticket-reservation branch. 
+
 `POST /reserve-ticket/`
+
 Reserves ticket for later payment. 
 
 ### Request body
@@ -29,7 +31,7 @@ If successful a session cookie will be returned.
 
 ### Example request
 
-Request using curl. The cookie.utf8 file is the same file that the request in reserve ticket created. 
+Request using curl.
 ```bash
 curl --cookie-jar cookies.utf8 -v POST <Your URL>/reserve-ticket/ \
         --header "Content-Type:application/json" \
@@ -69,8 +71,10 @@ Reserves tickets to the event with event_id. Reserves Count1 of Type1 tickets an
 
 # Start payment
 Currently only available in ticket-reservation branch. 
+
 `POST /start-payment/`
 Starts the swish payment process. 
+
 
 ### Request body
 The parameters and data of this endpoint are subjects to change since the API is still in development. 
@@ -90,7 +94,7 @@ If successful a swish token is sent. This token is used to interact with the use
 |500 INTERNAL SERVER ERROR|Returned when there is an unknown error with the server. |
 
 ### Example request
-Request using curl. 
+Request using curl. The cookie.utf8 file is the same file that the request in reserve ticket created. 
 ```bash
 curl -v --cookie cookies.utf8 <Your URL>/start-payment/ \
         --header "Content-Type:application/json" \
