@@ -27,7 +27,7 @@ If successful a session cookie will be returned.
 |---------:|:---------------|
 |201 CREATED|Reservation of tickets are successful. Receives a session cookie that is used to access the tickets. |
 |403 FORBIDDEN|Returned if the request tried to perform forbidden operations. Such as requesting to many or a negative amount of tickets.|
-|404 NOT FOUND|Returned if the chapter event to book tickets for could not be found. |
+|404 NOT FOUND|Returned if the chapter event or ticket type to book tickets for could not be found. |
 |500 INTERNAL SERVER ERROR|Returned when there is an unknown error with the server. |
 
 ### Example request
