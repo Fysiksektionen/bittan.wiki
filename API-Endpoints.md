@@ -92,6 +92,7 @@ If successful a swish token is sent. This token is used to interact with the use
 |Response code||
 |---------:|:---------------|
 |200 OK|Starting the payment is successful. Receives a Swish token. |
+|400 BAD REQUEST|Returned when the data is invalid.|
 |403 FORBIDDEN|Returned if the user session is expired. |
 |500 INTERNAL SERVER ERROR|Returned when there is an unknown error with the server. |
 
