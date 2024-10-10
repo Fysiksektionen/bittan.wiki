@@ -23,3 +23,11 @@ When migrating or running `./create_mockdata.sh`, you may see an error message s
 - Delete `/backend/bittan/bittan/migrations`
 - Delete `/backend/postgres-data`
 - Delete and rebuild the container
+
+
+# Swish
+To be able to get callback responses from Swish, you app has to be accessible from "the internet". To do this you can use a service such as [localhost.run](https://localhost.run/). This allows you to get a https link to your django application. Use the command below and copy the https://*.lhr.life
+
+```bash
+ssh -R 80:localhost:8000 nokey@localhost.run
+```
