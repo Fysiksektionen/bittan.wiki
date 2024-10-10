@@ -7,6 +7,7 @@ Describes one potential ticket, or an attempt at creating a ticket. Fields:
 - `time_created`
 - `payment`
 - `ticket_type`
+- `times_used`
 
 # Payment
 Describes one potential payment, or an attempt at creating a payment. Fields:
