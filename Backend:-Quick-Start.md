@@ -26,8 +26,11 @@ When migrating or running `./create_mockdata.sh`, you may see an error message s
 
 
 # Swish
-To be able to get callback responses from Swish, you app has to be accessible from "the internet". To do this you can use a service such as [localhost.run](https://localhost.run/). This allows you to get a https link to your django application. Use the command below and copy the https://*.lhr.life
+To be able to get callback responses from Swish, you app has to be accessible from "the internet". To do this you can use a service such as [Serveo](http://serveo.net/) or [Localrun](https://localhost.run/). A list of services like these can be [found here](https://github.com/anderspitman/awesome-tunneling). These allows you to get a https link to your django application. We recomend using Serveo since it's free and does not change it's address so often. Run the command below to tunnel your django application. 
 
 ```bash
-ssh -R 80:localhost:8000 nokey@localhost.run
+ssh -R 80:localhost:8000 serveo.net
+
+# Or if you would like a particular subdomain
+ssh -R <subdomain>:80:localhost:8000 serveo.net
 ```
