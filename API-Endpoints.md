@@ -123,3 +123,26 @@ Response
 "e2ce062d69294373838e65f6e5d24b1c"
 ```
 Starts a swish payment and returns the Swish token. 
+
+# Get chapterevents
+
+`GET /get_chapterevents/`
+
+Retrieves all chapterevents where `sales_stop_at` has not been surpassed, serialized with the fields `id`, `title`, `description`, `event_at`.
+
+Example of response content:
+```json
+[
+ {
+  "id":1,
+  "title":"Fysikalen Dag 1",
+  "description":"Första dagen av Fysikalen.",
+  "event_at":"2025-10-31T18:21:39.396186+01:00"
+ },
+ {
+  "id":2,
+  "title":"Fysikalen Dag 2",
+  "description":"Andra dagen av Fysikalen.",
+  "event_at":"2025-11-01T18:21:39.396186+01:00"}
+]
+```
