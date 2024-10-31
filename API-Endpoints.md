@@ -140,9 +140,33 @@ Example of response content:
   "event_at":"2025-10-31T18:21:39.396186+01:00"
  },
  {
-  "id":2,
+  "id":"2,
   "title":"Fysikalen Dag 2",
   "description":"Andra dagen av Fysikalen.",
   "event_at":"2025-11-01T18:21:39.396186+01:00"}
 ]
+```
+
+# Validate ticket
+
+`PUT /validate_ticket/`
+
+Determines a ticket validity. 
+
+### Request body
+
+* `external_id` `string` *Required*</span> <br>
+    The external id of the ticket to validate. 
+
+|Response code||
+|---------:|:---------------|
+|200 OK|Ticket was validated successfully and a response with information about the tickets validity is received. |
+|400 BAD_REQUEST|The request body was wrongly formatted. |
+
+Example of response content:
+```json
+{
+  "times_used": 1,
+  "status": "PAID"
+}
 ```
