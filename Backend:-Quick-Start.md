@@ -32,7 +32,7 @@ When migrating or running `./create_mockdata.sh`, you may see an error message s
 
 
 # Swish
-To be able to get callback responses from Swish, you app has to be accessible from "the internet". To do this you can use a service such as [Serveo](http://serveo.net/) or [Localrun](https://localhost.run/). A list of services like these can be [found here](https://github.com/anderspitman/awesome-tunneling). These allows you to get a https link to your django application. We recomend using Serveo since it's free and does not change it's address so often. Run the command below to tunnel your django application. To run Serve you only need to have ssh installed. 
+To be able to get callback responses from Swish, you app has to be accessible from "the internet". To do this you can use a service such as [Serveo](http://serveo.net/) or [Localrun](https://localhost.run/). A list of services like these can be [found here](https://github.com/anderspitman/awesome-tunneling). These allows you to get a https link to your django application. We recomend using Serveo since it's free and does not change it's address so often. Run the command below to tunnel your django application. To run Serve you only need to have ssh installed. On your host machine (not in the docker container) run:
 
 ```bash
 ssh -R 80:localhost:8000 serveo.net
