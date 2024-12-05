@@ -134,17 +134,50 @@ Retrieves all chapterevents where `sales_stop_at` has not been surpassed, serial
 Example of response content:
 ```json
 [
- {
-  "id":1,
-  "title":"Fysikalen Dag 1",
-  "description":"Första dagen av Fysikalen.",
-  "event_at":"2025-10-31T18:21:39.396186+01:00"
- },
- {
-  "id":"2,
-  "title":"Fysikalen Dag 2",
-  "description":"Andra dagen av Fysikalen.",
-  "event_at":"2025-11-01T18:21:39.396186+01:00"}
+    {
+        "id": 1,
+        "title": "Fysikalen Dag 1",
+        "description": "Första dagen av Fysikalen.",
+        "event_at": "2025-12-05T18:49:12.677086+01:00",
+        "max_tickets_per_payment": 8,
+        "sales_stop_at": "2025-12-05T18:49:12.677086+01:00",
+        "ticket_types": [
+            {
+                "id": 1,
+                "price": "199.99",
+                "title": "Standardbiljett",
+                "description": "En vanlig biljett."
+            },
+            {
+                "id": 2,
+                "price": "99.50",
+                "title": "Studentbiljett",
+                "description": "En billigare biljett."
+            }
+        ]
+    },
+    {
+        "id": 2,
+        "title": "Fysikalen Dag 2",
+        "description": "Andra dagen av Fysikalen.",
+        "event_at": "2025-12-06T18:49:12.677086+01:00",
+        "max_tickets_per_payment": 8,
+        "sales_stop_at": "2025-12-05T18:49:12.677086+01:00",
+        "ticket_types": [
+            {
+                "id": 1,
+                "price": "199.99",
+                "title": "Standardbiljett",
+                "description": "En vanlig biljett."
+            },
+            {
+                "id": 2,
+                "price": "99.50",
+                "title": "Studentbiljett",
+                "description": "En billigare biljett."
+            }
+        ]
+    }
 ]
 ```
 
