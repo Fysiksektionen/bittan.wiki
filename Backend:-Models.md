@@ -23,7 +23,7 @@ Describes one event at Fysiksektionen (such as one day of Fysikalen) where ticke
 - `title`
 - `description`
 - `total_seats`
-- `max_tickets_per_payment`
+- `max_tickets_per_payment`: How many tickets a user is allowed to buy per payment
 - `sales_stop_at`
 - `ticket_types`
 - `reservation_duration`
