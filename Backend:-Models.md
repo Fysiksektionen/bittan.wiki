@@ -22,7 +22,8 @@ Describes one potential payment, or an attempt at creating a payment. Fields:
 Describes one event at Fysiksektionen (such as one day of Fysikalen) where tickets can be bought. Fields:
 - `title`
 - `description`
-- `max_tickets`
+- `total_seats`
+- `max_tickets_per_payment`
 - `sales_stop_at`
 - `ticket_types`
 - `reservation_duration`
