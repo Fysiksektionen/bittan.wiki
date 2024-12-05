@@ -129,7 +129,7 @@ Starts a swish payment and returns the Swish token.
 
 `GET /get_chapterevents/`
 
-Retrieves all chapterevents where `sales_stop_at` has not been surpassed. Also retries all relevant tickettypes that appears among the returned chapterevents. These are organized as `{"chapter_events": [...], "ticket_types": [...]}`
+Retrieves all chapterevents where `sales_stop_at` has not been surpassed. Also retries all relevant tickettypes that appear among the returned chapterevents. These are organized as `{"chapter_events": [...], "ticket_types": [...]}`
 
 Example of response content:
 ```json
