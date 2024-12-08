@@ -27,7 +27,13 @@ Sometimes the container running Django finishes before the container running Pos
 ## Migration issue
 When migrating or running `./create_mockdata.sh`, you may see an error message similar to `It is impossible to add a non-nullable field <X> to <Y> without specifying a default. If this is on your local machine where you don't care about the database, some or all of the following actions can be taken to fix this:
 - Delete `/backend/bittan/bittan/migrations`
-- Delete `/backend/postgres-data`
+- Delete the postgres_data by deleting its volume using the following commands:
+```bash
+docker compose stop postgres           # Stops the container (only required if container is running)
+docker compose rm postgres             # Removes the container (only required if container is running)
+docker volume rm backend_postgres_data # Removes the volume
+docker compose up -d postgres          # Restarts the container
+```
 - Delete and rebuild the container
 
 
