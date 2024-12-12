@@ -22,8 +22,6 @@ followed by `1`. NOTE: Depending on Git config, Windows users may need to change
 
 At this point, you should be able to open your favorite browser and go to `localhost:8000/admin` and login to the admin page with username "admin" and password "admin"!
 # Common issues
-## Django server is dead on startup
-Sometimes the container running Django finishes before the container running Postgres. This can be fixed simply by waiting a few seconds until Postgres is ready, and then updating a file (for example, saving it without making any changes) such as `/backend/bittan/bittan/settings.py` in order to make Django try to start again.
 ## Migration issue
 When migrating or running `./create_mockdata.sh`, you may see an error message similar to `It is impossible to add a non-nullable field <X> to <Y> without specifying a default. If this is on your local machine where you don't care about the database, some or all of the following actions can be taken to fix this:
 - Delete `/backend/bittan/bittan/migrations`
