@@ -1,7 +1,6 @@
 # Reserve ticket
-Currently only available in ticket-reservation branch. 
 
-`POST /reserve-ticket/`
+`POST /reserve_ticket/`
 
 Reserves ticket for later payment. 
 
@@ -14,7 +13,7 @@ The parameters and data of this endpoint are subjects to change since the API is
 * `tickets` `Array<Object>` *Required* <br>
     A list of objects that contains information about the ticket type to reserve as well as how many of each ticket type to reserve. 
     * `ticket_type` `string` *Required* <br>
-        The name of the ticket type to reserve.
+        The id of the ticket type to reserve.
     * `count` `int` *Required* <br>
         How many of the ticket type to reserve. Minimum value is $1$. 
 
@@ -72,9 +71,8 @@ Reserves tickets to the event with event_id. Reserves Count1 of Type1 tickets an
 
 
 # Start payment
-Currently only available in ticket-reservation branch. 
 
-`POST /start-payment/`
+`POST /start_payment/`
 
 Starts the swish payment process. 
 
@@ -95,6 +93,7 @@ If successful a swish token is sent. This token is used to interact with the use
 |200 OK|Starting the payment is successful. Receives a Swish token. |
 |400 BAD REQUEST|Returned when the data is invalid.|
 |403 FORBIDDEN|Returned if the user session is expired or if the tickets are already paid. |
+|408 Request timeout|The session has expired and renewal failed due to insufficient amount of tickets. |
 |500 INTERNAL SERVER ERROR|Returned when there is an unknown error with the server. |
 
 ### Example request
