@@ -14,3 +14,18 @@ curl -X POST "http://localhost:8000/swish/dummy/" # Creates a payment (which sho
 
 curl -X POST "http://localhost:8000/swish/dummy/?msg=RF07" # Simulates a payment which the user cancels.
 ```
+
+## Swish "prod-like" environment
+To set upp a production like environment you need to get a test SSN (social security number). These numbers are issued by Swish and are obtained by contacting the swish support team. If you need access to such a number, contact the Bittan contact person.
+
+At the time of writing, 21/1-2025, a test number has been aquired for the following people:
+- Gabriel Calotta
+- Leo Trollin
+- Jonathan Niklasson Godar
+- William Kraft
+- "WebMaster"
+
+
+These test SSN:s and their associated phone numbers are in the "Bittan känsligt" google drive.
+
+Inside the document "Swish Testnummer" there are links explain how to set up test bankid and a test swish. Thusfar the only quirk noticed is that the Swish support team wrote that we should use "personal codes" for setting up the test bankid, however no such code was provided from them. Creating the test BankId by using a production bankid however seems to work.
