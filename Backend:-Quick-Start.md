@@ -1,8 +1,9 @@
 # Startup
 Before starting you have to create a .env file in ``bittan/backend/bittan/bittan/.env`` and write
 ```
-BITTAN_BACKEND_URL=<URL> #E.g https://XXX.serveo.net
-BITTAN_FRONTEND_URL=<URL> 
+# NOTE: For swish to accept the url it has to be an https url. Also localhost will not work with regards to being accessed from other devices
+BITTAN_BACKEND_URL=http://localhost:8000 #E.g https://XXX.serveo.net
+BITTAN_FRONTEND_URL=http://localhost:3000
 ```
 Where url is a url from which you globally can access your app. Read the Swish section if you do not know how to get a globally accessible url. If you do not need swish to work, you can write anything in place of <URL> and just let swish not be able to reach you.
 
